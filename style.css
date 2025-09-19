@@ -1,0 +1,162 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background: rgb(239, 187, 187);
+    color: rgb(82, 32, 32);
+}
+
+
+nav {
+    display: flex;
+    padding: 10px 10px;
+    justify-content: space-between;
+    background: rgb(75, 75, 75);
+    color:beige
+}
+
+nav h1 {
+    font-size: 1.3rem;
+}
+
+nav h2 {
+    font-size: 1.1rem;
+    margin-top: 2px;
+}
+
+
+nav a {
+    text-decoration: none;
+    color: beige
+}
+
+
+.donut-maker {
+    background-color: #edcfbf;
+    height: 500px;
+    text-align: center;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+}
+
+
+.container {
+    background-color: rgb(232, 232, 232);
+    width: 450px;
+    height: 400px;
+    border-radius: 5%;
+    border: 2px solid rgb(56, 56, 56);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container button {
+    width: 160px;
+    padding: 10px 60px;
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+    background: rgb(214, 214, 214);
+    border-radius: 15px;
+    border: 1px solid rgb(132, 132, 132);
+    margin-bottom: 80px;
+    font-size: 1.4rem;
+
+}
+
+.donut-maker button {
+    white-space: nowrap;
+}
+
+.container h1 {
+  margin-top: 50px;
+  margin-bottom: 80px;;
+}
+
+.container p {
+    font-weight: Bold;
+
+}
+
+
+
+.auto-clicker {
+    display: flex;
+    justify-content: center;
+    margin-top: 60px;
+    
+}
+
+.auto-clicker button {
+    width: 180px;
+    padding: 20px 10px;
+    font-size: 0.9rem;
+
+}
+
+
+.reset-section {
+    display: flex;
+    justify-content: center;
+    margin-top: 80px;
+    margin-bottom: 100px;
+}
+
+
+
+.reset {
+    width: 280px;
+    padding: 20px 10px;
+    width: 90px;
+    padding: 10px 65px;
+    display: flex;
+    justify-content: center;
+    background: rgb(190, 117, 117);
+    border-radius: 15px;
+    border: 1px solid rgb(132, 132, 132);
+    color: rgb(244, 244, 244)
+}
+
+.about {
+    text-align: center;
+}
+
+
+.about-container {
+    padding: 50px;
+    height: 200px;
+    background-color: rgb(232, 232, 232);
+    width: 300px;
+    border-radius: 5%;
+    border: 2px solid rgb(56, 56, 56);
+    display: flex;
+    flex-direction: column;
+   
+    margin-bottom: 80px;
+}
+
+.about h1 {
+    margin-bottom: 15px;
+    margin-top: -10px;
+}
+
+
+
+
+.footer {
+    background: rgb(197, 197, 197);
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 20px;
+}
+
+.footer a {
+    text-decoration: none;
+    color: rgb(86, 74, 74);
+}
